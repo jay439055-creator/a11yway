@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bg-base: #F7F8FA;
+  --bg-surface: #FFFFFF;
+  --bg-surface-2: #F0F2F5;
+  --primary: #2563EB;
+  --primary-light: #EFF6FF;
+  --primary-dark: #1D4ED8;
+  --severity-high: #EF4444;
+  --severity-medium: #F59E0B;
+  --severity-low: #10B981;
+  --severity-high-bg: #FEF2F2;
+  --severity-medium-bg: #FFFBEB;
+  --severity-low-bg: #ECFDF5;
+  --text-primary: #111827;
+  --text-secondary: #6B7280;
+  --text-tertiary: #9CA3AF;
+  --border: #E5E7EB;
+  --border-strong: #D1D5DB;
+  --panel-width-left: 260px;
+  --panel-width-right: 320px;
+  --topbar-height: 52px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.shadow-card {
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06), 0 0 0 1px rgba(0,0,0,0.04);
+}
+
+.shadow-panel {
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+
+.shadow-float {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+}

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(mkdir -p /Users/sinji/Documents/Claude/Projects/a11yway/a11yway-app/.claude)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
